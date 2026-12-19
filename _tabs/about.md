@@ -17,7 +17,7 @@ Mądrości szukałem na studiach filozoficznych na UMCS. <br>
 O ludziach uczyłem się na psychologii SWPS. <br>
 Praktykę odbyłem w Grupie Synapsis i Warszawskim Ośrodku Interwencji Kryzysowej.<br>
 Aktualnie umiejętności kliniczne doskonalę w Centrum Terapii Poznawczej i Schematu Inter Ego. <br>
-Jestem w trakcie przygotowania pedagogicznego. 
+Jestem w trakcie przygotowania pedagogicznego i działam jako wolontariusz w Akademii Przyszłości. 
 
 
 # Nieformalnie
