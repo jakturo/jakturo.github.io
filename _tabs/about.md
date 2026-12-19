@@ -21,5 +21,5 @@ Jestem w trakcie przygotowania pedagogicznego.
 
 
 # Nieformalnie
-Lubię idee, naukę, ale i prozę życia. Staram się tłumaczyć naukową psychologię na intuicyjny, obrazowy język codziennych doświadczeń. W pracy kieruję się przede wszystkim ciekawością względem drugiego człowieka. Zachowuję postawę cierpliwości i braku uprzedzeń. 
+Lubię idee, naukę, ale i prozę życia. Staram się tłumaczyć naukową psychologię na intuicyjny, obrazowy język codziennych doświadczeń. Jestem naturalnie cierpliwy i ciekawy drugiego człowieka. 
 

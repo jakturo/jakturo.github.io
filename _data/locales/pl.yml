@@ -10,7 +10,7 @@ layout:
 # The tabs of sidebar
 tabs:
   # format: <filename_without_extension>: <value>
-  home: Posty (kafelki)
+  home: W czym pomagam
   categories: Kategorie
   tags: Tagi
   archives: Posty (timeline)
