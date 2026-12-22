@@ -138,6 +138,12 @@ collections:
     output: true
     sort_by: order
 
+# to library to jest doklejone
+
+  library:
+    output: true
+    permalink: /library/:name/
+
 defaults:
   - scope:
       path: "" # An empty string here means all files in the project
