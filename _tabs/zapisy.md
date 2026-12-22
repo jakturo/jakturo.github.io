@@ -19,5 +19,5 @@ Sens poradnictwa psychologicznego polega na **dostosowaniu porad do indywidualne
 
 # Kiedy warto?
 
-- Kiedy zauważyłeś/aś, że problem się powtarza, mimo prób rozwiązania go samemu lub przy pomocy najbliższego środowiska. 
-- Kiedy chcesz podnieść swoje umiejętności dzięki psychoedukacji i treningowi psychologicznemu. 
+Kiedy zauważyłeś/aś, że problem się powtarza, mimo prób rozwiązania go samemu lub przy pomocy najbliższego środowiska. <br>
+Lub kiedy chcesz podnieść swoje umiejętności dzięki psychoedukacji i treningowi psychologicznemu. 
