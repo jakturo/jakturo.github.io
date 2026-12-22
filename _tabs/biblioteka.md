@@ -13,19 +13,15 @@ permalink: /library/
 
 {% for group in groups %}
 
-  <h2>{{ group.name }}</h2>
+<h2>{{ group.name }}</h2>
 
-  {% assign articles = group.items | sort: "title" %}
+{% assign articles = group.items | sort: "title" %}
 
-  {% for article in articles %}
-    <div class="mb-3">
-      <a href="{{ article.url | relative_url }}">
-        {{ article.title }}
-      </a>
-      <p class="text-muted">
-        {{ article.description }}
-      </p>
-    </div>
-  {% endfor %}
+{% for article in articles %}
+<div class="mb-3">
+<a href="{{ article.url | relative_url }}">{{ article.title }}</a>
+<p class="text-muted">{{ article.description }}</p>
+</div>
+{% endfor %}
 
 {% endfor %}
