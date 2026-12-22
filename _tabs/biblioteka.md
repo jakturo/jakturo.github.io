@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Biblioteka
+title: Baza wiedzy
 icon: fas fa-book-open
 order: 3
 permalink: /library/
@@ -8,6 +8,8 @@ permalink: /library/
 
 
 <p>Moja autorska baza wiedzy.</p>
+
+Korzystasz? [☕ Postaw mi kawę](https://buycoffee.to/psychologodniechcenia)
 
 {% assign groups = site.library | group_by: "category" | sort: "name" %}
 
