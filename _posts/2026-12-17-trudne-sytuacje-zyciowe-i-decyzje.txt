@@ -1,6 +1,6 @@
 ---
-title:🪧 Trudne sytuacje życiowe
-icon: /assets/img/lucide/signpost.svg
+title: Trudne sytuacje życiowe
 ---
 
 Rozstania, zmiany zawodowe, kryzysy osobiste, trudności adaptacyjne, paraliż decyzyjny
+

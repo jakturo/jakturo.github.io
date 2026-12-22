@@ -14,4 +14,4 @@ Zadzwoń lub napisz aby umówić termin:
 
 # Dlaczego warto?
 
-Sens poradnictwa psychologicznego polega na **dostosowaniu porad do indywidualnej sytuacji**. Dobra rozmowa i diagnoza potrafią **zaoszczędzić dużo czasu**, który w przeciwnym razie mógłby zostać zmarnowany na błądzenie w poszukiwaniu przyczyn problemu. Szczególnie jeśli są przeprowadzone w dobrej atmosferze :)
+Sens poradnictwa psychologicznego polega na **dostosowaniu porad do indywidualnej sytuacji**. Dobra rozmowa i diagnoza potrafią **zaoszczędzić dużo czasu**, który w przeciwnym razie mógłby zostać zmarnowany na błądzenie w poszukiwaniu przyczyn problemu.
