@@ -5,7 +5,7 @@ icon: fas fa-user-plus
 order: 3
 
 ---
-**Konsultacja psychologiczna online**| 180 zł* / 50 m.
+**Konsultacja psychologiczna stacjonarnie/online**| 180 zł*
 
 Zadzwoń lub napisz aby umówić termin: 
 <br>790 251 025
