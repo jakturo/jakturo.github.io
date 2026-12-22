@@ -15,14 +15,14 @@ Potencjalne trudności obejmują:
 Praca psychologiczna może obejmować:
 - Klaryfikację wartości.
 - Rozpoznawanie ich hierarchii.
-- Identyfikowanie konfliktów wartości (konflikty wartości są chyba najtrudniejszym do zarządzania rodzajem konfliktu).
+- Identyfikowanie konfliktów wartości (konflikty wartości są jednym z najtrudniejszych rodzajów konfliktu).
 - Rozróżnianie własnych priorytetów od społecznych oczekiwań.
 - Analizę kosztów realizowania poszczególnych wartości.
 - Przekładanie wartości na cele i konkretne działania.
 - Reorganizację priorytetów w obliczu zmian życiowych.
 
 Patrz: koło wartości Shaloma Schwartza<br>
-[Zastosowanie w psychoterapii](https://www.psychologytoday.com/gb/blog/magical-enlightenment/202111/the-role-values-in-psychotherapy)
+[Zastosowanie w psychoterapii(po angielsku)](https://www.psychologytoday.com/gb/blog/magical-enlightenment/202111/the-role-values-in-psychotherapy)
 
 Co ciekawe:
 
