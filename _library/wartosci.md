@@ -22,7 +22,7 @@ Praca psychologiczna może obejmować:
 - Reorganizację priorytetów w obliczu zmian życiowych.
 
 Patrz: koło wartości Shaloma Schwartza<br>
-[Zastosowanie w psychoterapii(po angielsku)](https://www.psychologytoday.com/gb/blog/magical-enlightenment/202111/the-role-values-in-psychotherapy)
+[Zastosowanie w psychoterapii (po angielsku)](https://www.psychologytoday.com/gb/blog/magical-enlightenment/202111/the-role-values-in-psychotherapy)
 
 Co ciekawe:
 
