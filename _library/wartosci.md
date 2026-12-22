@@ -22,3 +22,9 @@ Praca psychologiczna może obejmować:
 - Reorganizację priorytetów w obliczu zmian życiowych.
 
 Patrz: koło wartości Shaloma Schwartza
+[Zastosowanie w psychoterapii](https://www.psychologytoday.com/gb/blog/magical-enlightenment/202111/the-role-values-in-psychotherapy)
+
+Co ciekawe:
+```In serious relationships, we tend to like or love others with similar values. In real life, to determine value structure requires many months of talking and observing. Therapy accelerates this process.
+
+You can't list or assert values on a resume. The odd thing about values is that they are not listed on your resume. They are subjectively determined and dissected after hiring as a factor in your continued employment.```
