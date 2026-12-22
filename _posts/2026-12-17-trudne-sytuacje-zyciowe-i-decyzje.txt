@@ -1,6 +1,6 @@
 ---
 title: Trudne sytuacje życiowe
-image: /assets/img/luscide/signpost.svg
+image: /assets/img/lucide/signpost.svg
 ---
 
-Rozstania, zmiany zawodowe, kryzysy osobiste, trudności adaptacyjne, paraliżujące decyzje 
+Rozstania, zmiany zawodowe, kryzysy osobiste, trudności adaptacyjne, paraliż decyzyjny
