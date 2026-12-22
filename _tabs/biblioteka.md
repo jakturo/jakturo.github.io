@@ -7,9 +7,9 @@ permalink: /library/
 ---
 
 
-<p>Moja autorska baza wiedzy.</p>
+<p>Moja autorska baza wiedzy. Korzystasz? [☕ Postaw mi kawę](https://buycoffee.to/psychologodniechcenia)</p>
 
-Korzystasz? [☕ Postaw mi kawę](https://buycoffee.to/psychologodniechcenia)
+
 
 {% assign groups = site.library | group_by: "category" | sort: "name" %}
 
