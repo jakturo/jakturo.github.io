@@ -9,7 +9,7 @@ Potencjalne trudności obejmują:
 - Brak klarowności wartości – trudność w określeniu tego, co jest ważne.
 - Rozbieżność między wartościami a działaniem – życie niezgodne z własnymi priorytetami.
 - Nadmierną sztywność – realizowanie wartości niezależnie od kontekstu i kosztów.
-- Niekontrolowaną internalizację – podporządkowanie życia cudzym oczekiwaniom.
+- Niekontrolowaną internalizację – podporządkowanie życia cudzym oczekiwaniom (przeciwieństwem będzie kontrolowana internalizacja).
 - Utratę możliwości realizowania wartości – np. wskutek choroby, niepełnosprawności lub utraty pracy.
 
 Praca psychologiczna może obejmować:
@@ -29,3 +29,5 @@ Co ciekawe:
 >In serious relationships, we tend to like or love others with similar values. In real life, to determine value structure requires many months of talking and observing. Therapy accelerates this process.
 >
 >You can't list or assert values on a resume. The odd thing about values is that they are not listed on your resume. They are subjectively determined and dissected after hiring as a factor in your continued employment.
+
+Podobieństwo wartości i różnica (dopełnianie się) kompetencji, to całkiem dobry przepis na relację. 
