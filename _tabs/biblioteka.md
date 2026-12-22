@@ -2,12 +2,12 @@
 layout: page
 title: Biblioteka
 icon: fas fa-book-open
-order: 4
+order: 3
 permalink: /library/
 ---
 
 
-<p>Autorska baza wiedzy psychologicznej.</p>
+<p>Moja autorska baza wiedzy.</p>
 
 {% assign groups = site.library | group_by: "category" | sort: "name" %}
 

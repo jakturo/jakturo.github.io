@@ -2,7 +2,7 @@
 # the default layout is 'page'
 title: Zapisz się
 icon: fas fa-user-plus
-order: 3
+order: 4
 
 ---
 **Konsultacja psychologiczna stacjonarnie/online**| 180 zł*
