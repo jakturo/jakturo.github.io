@@ -1,5 +1,5 @@
 ---
 title: test
 layout: page
-category: filozofia
+category: test
 ---
