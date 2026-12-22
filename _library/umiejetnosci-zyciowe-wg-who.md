@@ -12,15 +12,16 @@ Kompetencje życiowe to umiejętności umożliwiające adaptacyjne i pozytywne z
 [Źródło:Skills
 for Health](https://www.ircwash.org/sites/default/files/WHO-2003-Skills.pdf)
 
-| Kompetencja życiowa | Nazwa angielska |
-|---|---|
-| Samoświadomość | Self-awareness |
-| Empatia | Empathy |
-| Myślenie krytyczne | Critical thinking |
-| Myślenie twórcze | Creative thinking |
-| Podejmowanie decyzji | Decision-making |
-| Rozwiązywanie problemów | Problem-solving |
-| Skuteczna komunikacja | Effective communication |
-| Umiejętności interpersonalne | Interpersonal relationship skills |
-| Radzenie sobie z emocjami | Coping with emotions |
-| Radzenie sobie ze stresem | Coping with stress |
+| Kompetencja życiowa | Przykładowe ćwiczenie |
+| --- | --- |
+| Samoświadomość | Identyfikowanie własnych mocnych i słabych stron, potrzeb i reakcji. |
+| Empatia | Odgrywanie tej samej sytuacji z perspektywy różnych osób. |
+| Myślenie krytyczne | Analizowanie wiarygodności informacji i argumentów. |
+| Myślenie twórcze | Generowanie wielu rozwiązań jednego problemu bez ich początkowego oceniania. |
+| Podejmowanie decyzji | Porównywanie możliwych konsekwencji różnych wyborów. |
+| Rozwiązywanie problemów | Przechodzenie przez kolejne etapy rozwiązywania rzeczywistego problemu. |
+| Skuteczna komunikacja | Odgrywanie scenek wymagających asertywnej odmowy. |
+| Umiejętności interpersonalne | Wspólne wykonywanie zadań wymagających negocjacji i współpracy. |
+| Radzenie sobie z emocjami | Rozpoznawanie emocji i ćwiczenie alternatywnych sposobów reagowania. |
+| Radzenie sobie ze stresem | Identyfikowanie stresorów i ćwiczenie technik relaksacyjnych. |
+
