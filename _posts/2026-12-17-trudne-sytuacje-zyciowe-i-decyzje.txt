@@ -1,5 +1,5 @@
 ---
-title: Trudne sytuacje życiowe
+title:🪧 Trudne sytuacje życiowe
 icon: /assets/img/lucide/signpost.svg
 ---
 
